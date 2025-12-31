@@ -1,0 +1,22 @@
+# Logs
+*.log
+nom-debug.log*
+
+
+# env
+.env
+*.env
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+lib-cov
+coverage
+.grunt
+.lock-wscript
+build/Release
+
+node_modules
+.DS_Store
